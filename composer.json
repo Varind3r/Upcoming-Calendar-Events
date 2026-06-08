@@ -1,0 +1,13 @@
+{
+  "name": "upcoming-calendar-events/plugin",
+  "description": "Upcoming Calendar Events plugin for WordPress with Google Calendar integration.",
+  "type": "wordpress-plugin",
+  "autoload": {
+    "psr-4": {
+      "UpcomingCalendarEvents\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  }
+}
